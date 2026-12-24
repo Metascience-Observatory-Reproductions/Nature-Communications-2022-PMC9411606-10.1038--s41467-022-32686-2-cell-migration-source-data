@@ -1,0 +1,27 @@
+panel,group,plotted_points,file_values,generated_draws,tolerance,shift_vs_file,worst_vs_file,shift_vs_generated,worst_vs_generated,plotted_dots_match
+Fig. 2d,Ctrl,261,261,522-782,0.1,-0.028,0.036,-0.028,0.036,file and generated
+Fig. 2d,FFFIKLLI,280,280,783-1062,0.1,-0.028,0.033,-0.028,0.033,file and generated
+Fig. 2d,1:1,230,230,1293-1522,0.1,-0.029,0.032,-0.029,0.032,file and generated
+Fig. 2d,1:2,260,260,1523-1782,0.1,-0.028,0.033,-0.028,0.033,file and generated
+Fig. 2d,1:4,214,214,1783-1996,0.1,-0.028,0.033,-0.028,0.033,file and generated
+Fig. 2d,1:249,278,278,1997-2274,0.1,-0.031,0.033,-0.031,0.033,file and generated
+Supp. Fig. 31h,Ctrl,250,169,3275-3524,0.1,-0.023,0.034,-0.023,0.034,file and generated
+Supp. Fig. 31h,FFFIKLLI,250,176,3525-3774,0.1,-0.063,0.398,-0.025,0.033,generated
+Supp. Fig. 32g,Ctrl,250,219,2275-2524,0.1,-0.024,0.033,-0.024,0.033,file and generated
+Supp. Fig. 32g,FFFIKLLI,250,221,2525-2774,0.1,-0.025,0.032,-0.025,0.032,file and generated
+Supp. Fig. 34d-f,Ctrl,250,230,2775-3024,0.1,-0.020,0.029,-0.020,0.029,file and generated
+Supp. Fig. 34d-f,FFFIKLLI,250,232,3025-3274,0.1,-0.021,0.028,-0.021,0.028,file and generated
+Supp. Fig. 9f,"Glass, Ctrl",50,50,480-529,5.0,-1.896,2.054,-1.896,2.054,file and generated
+Supp. Fig. 9f,"FN, Ctrl",50,50,580-629,5.0,-1.852,2.185,-1.852,2.185,file and generated
+Supp. Fig. 9f,"LM5, Ctrl",50,50,680-729,5.0,-1.849,2.127,-1.849,2.127,file and generated
+Supp. Fig. 9f,"Glass, FFFIKLLI",50,50,780-829,5.0,-1.869,2.109,-1.869,2.109,file and generated
+Supp. Fig. 9f,"FN, FFFIKLLI",50,50,530-579,5.0,-2.195,2.419,-2.195,2.419,file and generated
+Supp. Fig. 9f,"LM5, FFFIKLLI",50,50,830-879,5.0,-1.626,2.172,-1.626,2.172,file and generated
+Supp. Fig. 4f,"HuH-7, Ctrl",30,30,6120-6149,0.8,-0.737,0.000,-0.737,0.000,file and generated
+Supp. Fig. 4f,"HuH-7, FFFIKLLI",30,30,6030-6059,0.8,-0.737,0.000,-0.737,0.000,file and generated
+Supp. Fig. 4f,"HeLa, Ctrl",30,30,6210-6239,0.8,-0.737,0.000,-0.737,0.000,file and generated
+Supp. Fig. 4f,"HeLa, FFFIKLLI",30,30,6180-6209,0.8,-0.737,0.000,-9.071,50.667,file
+Supp. Fig. 4f,"MCF-7, Ctrl",30,30,6270-6299,0.8,-0.737,0.000,-0.737,0.000,file and generated
+Supp. Fig. 4f,"MCF-7, FFFIKLLI",30,30,6240-6269,0.8,-0.737,0.000,-0.737,0.000,file and generated
+Supp. Fig. 4f,"Ect1/E6E7, Ctrl",30,30,6330-6359,0.8,-0.737,0.000,-0.737,0.000,file and generated
+Supp. Fig. 4f,"Ect1/E6E7, FFFIKLLI",30,30,6300-6329,0.8,-0.737,0.000,-0.737,0.000,file and generated
