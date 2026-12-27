@@ -5,7 +5,7 @@
 - 3,854 per-cell values in the Source Data workbook equal MATLAB's default random stream (`rng(0)`, `randn`), scaled as `a + b·z` and rounded as printed: the persistence index of Fig. 2d and Supplementary Figs. 31h, 32g and 34, and the adhesion, spreading-area and count columns of Supplementary Figs. 4f, 4m, 5b, 9b, 9d and 9f (42 blocks, one stream, draws 40–6689). 14 more cells equal a generated value plus a round number; 2 are not reproduced.
 - The paper presents them as measurements of tracked cells ("n = 261, 280, 230, 260, 214, and 278 cells") and of adhesion assays, and does not say any were generated. The authors' linked MATLAB code only plots TrackMate trajectories.
 - The published panels plot these values. Supplementary Figs. 31h, 32g and 34 draw 250 dots per group, more than the file and captions have (169–232); the extra dots equal the next draws of the same blocks.
-- The printed p-values do not follow from the file (Supp. Fig. 34: printed 0.2391, file 0.026), and the Fig. 2d error bars span ± the file's s.d. where the legend says s.e.m.
+- Some printed p-values do not follow from the file (Supp. Fig. 34: printed 0.2391, file 0.026), and the Fig. 2d error bars span ± the file's s.d. where the legend says s.e.m.
 
 ## Paper
 
@@ -261,7 +261,7 @@ Fig. S4f of Hu et al. 2022 (CC BY 4.0), with the source data values drawn on top
 4. **Standardised values** look like normal draws (item 4 prints mean, s.d. and extremes per figure).
 5. **Shifted cells:** all 14 equal `round(generated + k)` exactly.
 6. **Printed means agree with the file:** Supp. Fig. 9b 171.2/157.4/162.2, 9d 2331/3026/2964/3129, 9f 2823/3980/3457/1802/1882/1763.
-7. **Printed p-values do not follow from the file** (tests named in the legends):
+7. **Some printed p-values do not follow from the file** (tests named in the legends):
 
    | panel | printed | from the file |
    |---|---|---|
